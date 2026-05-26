@@ -1,0 +1,18 @@
+{
+  "engagement": [],
+  "conversion": [],
+  "seo": [
+    "Optimise meta titles/descriptions on top landing pages for higher CTR.",
+    "Build internal links from high-traffic pages to conversion pages.",
+    "Add schema markup (Product, Article) to improve rich-result eligibility."
+  ],
+  "ux": [
+    "Mobile traffic is 38.4%. Prioritise mobile-first design and tap-target spacing on the main CTA.",
+    "High exit rate on `/thank-you` (100.0%). Investigate intent mismatch; add clearer next-step CTA or related content.",
+    "High exit rate on `/blog/seo-tips` (37.63%). Investigate intent mismatch; add clearer next-step CTA or related content.",
+    "High exit rate on `/pricing` (37.32%). Investigate intent mismatch; add clearer next-step CTA or related content."
+  ],
+  "acquisition": [
+    "Largest traffic source is 'Organic Search'. Diversify by investing in under-performing channels (Email, Referral)."
+  ]
+}

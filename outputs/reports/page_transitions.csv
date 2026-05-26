@@ -1,0 +1,16 @@
+from_page,to_page,count
+/,/products/laptop,461
+/,/checkout,455
+/,/about,453
+/,/contact,439
+/,/pricing,431
+/,/blog/seo-tips,425
+/,/products,419
+/,/blog,418
+/,/products/phone,413
+/,/,412
+/checkout,/thank-you,140
+/about,/checkout,91
+/contact,/checkout,84
+/products/laptop,/checkout,83
+/checkout,/checkout,82

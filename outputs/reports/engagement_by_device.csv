@@ -1,0 +1,4 @@
+device_type,sessions,avg_pages,avg_duration_min,bounce_rate_pct,conversion_rate_pct
+Desktop,2177,3.6,2.42,7.4,4.46
+Mobile,1536,3.55,2.43,6.77,2.34
+Tablet,287,3.66,2.38,6.62,2.44

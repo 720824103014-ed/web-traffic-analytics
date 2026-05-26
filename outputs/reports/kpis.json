@@ -1,0 +1,44 @@
+{
+  "total_page_views": 14329,
+  "unique_visitors": 1725,
+  "total_sessions": 4000,
+  "bounce_rate_pct": 7.1,
+  "avg_session_duration_min": 2.42,
+  "conversion_rate_pct": 3.5,
+  "returning_visitor_share_pct": 36.12,
+  "top_pages": {
+    "/": 4955,
+    "/checkout": 1166,
+    "/products/laptop": 1051,
+    "/about": 1043,
+    "/blog/seo-tips": 1023
+  },
+  "top_exit_pages": {
+    "/": 629,
+    "/blog/seo-tips": 385,
+    "/products/laptop": 374,
+    "/checkout": 371,
+    "/pricing": 365
+  },
+  "traffic_source_share": {
+    "Organic Search": 40.52,
+    "Direct": 19.35,
+    "Social": 13.4,
+    "Referral": 10.68,
+    "Paid Ads": 9.55,
+    "Email": 6.5
+  },
+  "device_share": {
+    "Desktop": 54.42,
+    "Mobile": 38.4,
+    "Tablet": 7.18
+  },
+  "top_countries": {
+    "United States": 1211,
+    "India": 1000,
+    "United Kingdom": 394,
+    "Germany": 334,
+    "Canada": 228
+  },
+  "peak_hour": 13
+}
